@@ -1,0 +1,10 @@
+# Personal
+plan.md
+plan/
+notes/
+.obsidian/
+
+# Python
+venv/
+__pycache__/
+.env
